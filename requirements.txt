@@ -1,0 +1,9 @@
+# Local inference demo. This is a starting dependency list, not a verified lockfile.
+torch
+torchvision
+streamlit
+numpy
+Pillow
+opencv-python-headless==4.10.0.84
+albumentations==1.4.7
+segmentation-models-pytorch==0.3.3

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+dataset/
+datasets/
+
+# Model weights
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# IDE
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db

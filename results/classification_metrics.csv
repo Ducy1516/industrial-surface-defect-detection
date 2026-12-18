@@ -1,0 +1,5 @@
+experiment,test_samples,accuracy,precision,recall,f1
+baseline,44,0.9545,1.0000,0.8000,0.8889
+augmentation,44,0.9545,1.0000,0.8000,0.8889
+weighted_sampler,44,0.9545,1.0000,0.8000,0.8889
+focal_loss,44,0.9545,1.0000,0.8000,0.8889

@@ -1,0 +1,6 @@
+experiment,epochs,threshold,test_samples,global_dice,global_iou,pixel_accuracy
+pretrained_bce_dice,20,0.5,23,0.7982,0.6642,0.9860
+pretrained_bce,10,0.5,23,0.7724,0.6292,0.9836
+pretrained_bce_dice_ablation,10,0.5,23,0.5717,0.4003,0.9740
+random_initialization_bce,10,0.5,23,0.0327,0.0166,0.9638
+pretrained_bce_dice_optimized,20,0.1,23,0.8022,0.6697,0.9855
